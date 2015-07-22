@@ -1,0 +1,1 @@
+La arquitectura del sistema está basado en un cliente -servidor desarrollado en io.js  mongo db api de facebook
